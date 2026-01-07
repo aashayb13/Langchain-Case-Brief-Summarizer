@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree /F /A \"d:\\\\Yikes\\\\Langchain Case Brief Summarizer\")",
+      "Bash(git add:*)"
+    ]
+  }
+}

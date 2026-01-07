@@ -1,0 +1,55 @@
+# Core LangChain and LangGraph
+langchain==0.3.13
+langchain-community==0.3.13
+langchain-core==0.3.28
+langgraph==0.2.60
+langgraph-checkpoint-postgres==2.0.12
+
+# LLM Providers
+langchain-anthropic==0.3.3
+anthropic==0.43.1
+
+# Document Loaders
+pypdf==5.1.0
+python-docx==1.1.2
+unstructured==0.17.2
+unstructured[pdf]==0.17.2
+pytesseract==0.3.13
+pillow==11.0.0
+
+# Text Processing and Embeddings
+tiktoken==0.8.0
+sentence-transformers==3.3.1
+
+# Vector Stores
+chromadb==0.5.23
+psycopg2-binary==2.9.10
+
+# NER and De-identification
+spacy==3.8.3
+transformers==4.47.1
+torch==2.5.1
+
+# Readability Analysis
+textstat==0.7.4
+
+# Data Processing
+pydantic==2.10.5
+pydantic-settings==2.7.0
+python-dateutil==2.9.0.post0
+
+# Web Framework (for UI)
+fastapi==0.115.6
+uvicorn==0.34.0
+websockets==14.1
+
+# Environment and Configuration
+python-dotenv==1.0.1
+
+# Utilities
+python-json-logger==3.2.1
+tenacity==9.0.0
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.25.2
