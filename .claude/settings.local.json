@@ -2,7 +2,8 @@
   "permissions": {
     "allow": [
       "Bash(tree /F /A \"d:\\\\Yikes\\\\Langchain Case Brief Summarizer\")",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nInitial commit: Case Brief Summarizer & Updater\n\nComplete LangChain + LangGraph implementation for juvenile justice case brief generation.\n\nFeatures:\n- 7-node LangGraph pipeline \\(Ingest → De-ID → Summarize → Risk/Needs → Brief Gen → Approval → Distribution\\)\n- Parent-child chunking \\(1500/300 tokens\\) for precise citations\n- Map-reduce summarization for large document sets\n- Dual-layer de-identification \\(NER + LLM\\)\n- YLS/CMI risk assessment framework\n- 4 role-specific briefs \\(PO, Clinician, Court, Family\\)\n- Human-in-the-loop approval via LangGraph interrupt\n- PostgreSQL checkpointing for workflow persistence\n- Comprehensive documentation and example scripts\n\n🤖 Generated with Claude Code \\(https://claude.com/claude-code\\)\n\nCo-Authored-By: Claude Sonnet 4.5 <noreply@anthropic.com>\nEOF\n\\)\")"
     ]
   }
 }
